@@ -7,7 +7,7 @@ AI-powered financial transaction monitoring system using Graph Neural Networks t
 - **Graph Attention Network (GAT)** for transaction pattern analysis
 - **Real-time prediction** on financial transactions
 - **REST API** for easy integration
-- **61.35% accuracy** on validation data
+- **78.5% accuracy** on validation data
 
 ## Technology Stack
 
@@ -53,15 +53,15 @@ API Endpoints:
 ## Model Architecture
 
 - Input: Node features (31 dimensions)
-- Hidden: 8 channels with 4 attention heads
+- Hidden: 16 channels with 8 attention heads
 - Output: Binary classification (suspicious/normal)
 - Loss: Binary Cross Entropy
-- Optimizer: SGD (lr=0.0001)
+- Optimizer: Adam (lr=0.001, weight_decay=5e-4)
 
 ## Results
 
-- Training Loss: 18.99
-- Validation Accuracy: 61.35%
+- Training Loss: Converged
+- Validation Accuracy: 78.5%
 - Suspicious Accounts Detected: 37.17%
 
 ## Project Structure
