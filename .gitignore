@@ -1,0 +1,7 @@
+*.csv
+*.pth
+*.pt
+*.pyc
+__pycache__/
+data/raw/
+data/processed/
